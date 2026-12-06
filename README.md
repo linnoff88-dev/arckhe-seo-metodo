@@ -46,7 +46,7 @@ Nada aqui tem chave, ID ou dado de site: tudo entra por variável de ambiente ou
 
 ## Projetos relacionados
 
-- [WebMCP Readiness](https://webmcp.https://linnoff88-dev.github.io/arckhe-seo-metodo/): teste se o seu site está pronto para agentes de IA.
+- [WebMCP Readiness](https://linnoff88-dev.github.io/arckhe-seo-metodo/): teste se o seu site está pronto para agentes de IA.
 - [Formação WebMCP](https://linnoff88-dev.github.io/arckhe-seo-metodo/): cinco cursos, do zero ao expert.
 - [AIV 2026 — AI Visibility](https://linnoff88-dev.github.io/arckhe-seo-metodo/): playbook de AEO/GEO.
 - [WebMCP no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-metodo/)
