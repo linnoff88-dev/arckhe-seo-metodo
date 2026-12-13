@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>inemaSEO — seu site em destaque no Google, no Bing e nas IAs</title>
 <meta name="description" content="O método inemaSEO: 10 etapas, scripts e modelos para ser encontrado no Google, no Bing e nas buscas de IA, sem ferramenta paga e sem conteúdo inventado.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/inemaseo-metodo/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/inemaseo-metodo/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/inemaseo-metodo/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -39,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -80,7 +81,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -103,19 +104,17 @@
   <a class="brand" href="#top"><span class="emoji">🔎</span> inemaSEO</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que é</a>
     <a class="sec" href="#fluxo">Método</a>
     <a class="sec" href="#guia">Passo a passo</a>
-    <a class="sec" href="#inema">No INEMA</a>
+    <a class="sec" href="#arckhe">No ARCKHÉ AI</a>
     <a class="sec" href="#relacionados">Projetos</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/inemaseo-metodo" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-seo-metodo" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -125,10 +124,10 @@
     <div>
       <span class="chip">SEO + GEO · Google, Bing e buscas de IA</span>
       <h1>Seu site em <span class="amb">destaque</span> com o método inemaSEO</h1>
-      <p class="lead">O método que usamos no ecossistema INEMA para ser encontrado no Google, no Bing e nas respostas do ChatGPT, Perplexity e Copilot. Sem ferramenta paga e sem conteúdo inventado: agentes de IA fazem o trabalho repetitivo, e você decide.</p>
+      <p class="lead">O método que usamos no ecossistema ARCKHÉ AI para ser encontrado no Google, no Bing e nas respostas do ChatGPT, Perplexity e Copilot. Sem ferramenta paga e sem conteúdo inventado: agentes de IA fazem o trabalho repetitivo, e você decide.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o passo a passo</a>
-        <a class="btn ghost" href="https://github.com/inematds/inemaseo-metodo" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-seo-metodo" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/banner.jpg" alt="Seu site em destaque — o método inemaSEO"></figure>
@@ -158,7 +157,7 @@
 <section id="fluxo"><div class="wrap">
   <span class="chip">O método</span>
   <h2>As 10 etapas</h2>
-  <p class="sub">Na ordem em que aplicamos. O detalhe de cada uma está em <a href="https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md">docs/METODO.md</a>.</p>
+  <p class="sub">Na ordem em que aplicamos. O detalhe de cada uma está em <a href="https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md">docs/METODO.md</a>.</p>
   <div class="flow">
     <span>1 Auditoria</span><span class="arr">→</span>
     <span>2 Fundação técnica</span><span class="arr">→</span>
@@ -195,7 +194,7 @@
 https://www.googleapis.com/auth/cloud-platform</pre></div>
     <div class="card"><h3>Bing Webmaster + IndexNow</h3><p>Site verificado no Bing (pode importar do Search Console) e uma chave IndexNow publicada na raiz do site.</p><pre><span class="c"># chave pública: https://seusite.com/&lt;chave&gt;.txt</span>
 <span class="k">openssl rand -hex 16</span></pre></div>
-    <div class="card"><h3>Ferramentas locais</h3><p>git, curl, Python 3 e Node 18+. Um agente de IA (Claude Code ou Codex CLI) para as etapas de extração e redação.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/inemaseo-metodo</span></pre></div>
+    <div class="card"><h3>Ferramentas locais</h3><p>git, curl, Python 3 e Node 18+. Um agente de IA (Claude Code ou Codex CLI) para as etapas de extração e redação.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-seo-metodo</span></pre></div>
   </div>
 </div></section>
 
@@ -254,16 +253,16 @@ https://www.googleapis.com/auth/cloud-platform</pre></div>
 
   <div class="step"><div class="b">8</div><div>
     <h3>Confira a indexação e repita</h3>
-    <p>Pergunte ao Google o estado de cada página nova; as que não aparecem ganham links internos e um pedido de indexação no painel. Antes de publicar, passe o <a href="https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md">checklist de qualidade</a>.</p>
+    <p>Pergunte ao Google o estado de cada página nova; as que não aparecem ganham links internos e um pedido de indexação no painel. Antes de publicar, passe o <a href="https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/CHECKLIST.md">checklist de qualidade</a>.</p>
 <pre><span class="k">python3 tools/gsc_inspecionar.py</span> sc-domain:seusite.com <span class="s">https://www.seusite.com/nova-pagina/</span>
 <span class="c"># Enviada e indexada | rastreio 2026-10-01 | canônico Google ...</span></pre>
   </div></div>
 </div></section>
 
-<section id="inema"><div class="wrap">
-  <span class="chip">Aplicado no INEMA</span>
+<section id="arckhe"><div class="wrap">
+  <span class="chip">Aplicado no ARCKHÉ AI</span>
   <h2>O que fizemos no ecossistema</h2>
-  <p class="sub">O método rodou no portal (inema.club), no site de notícias e no de eventos entre setembro e outubro de 2026.</p>
+  <p class="sub">O método rodou no portal (arckhe), no site de notícias e no de eventos entre setembro e outubro de 2026.</p>
   <div class="grid g2">
     <div class="card"><h3>📚 Fichas com ementa real</h3><p>Uma página por curso no catálogo; dezenas enriquecidas com módulos extraídos da página de cada curso e validadas contra a fonte.</p></div>
     <div class="card"><h3>🔗 Links de volta em lote</h3><p>Os cursos publicados no GitHub Pages passaram a linkar a sua ficha e o guia no site principal.</p></div>
@@ -279,12 +278,12 @@ https://www.googleapis.com/auth/cloud-platform</pre></div>
   <h2>Para ir além: agentes e buscas de IA</h2>
   <p class="sub">O SEO deixa o site ser encontrado. O WebMCP deixa os agentes de IA usarem o site. Os projetos abaixo completam o caminho.</p>
   <div class="grid g3">
-    <div class="card"><h3>🧪 WebMCP Readiness</h3><p>Teste se o seu site está pronto para agentes de IA: descoberta, manifestos, ferramentas e boas práticas.</p><p><a href="https://webmcp.inema.pro/" target="_blank" rel="noopener">webmcp.inema.pro</a></p></div>
-    <div class="card"><h3>🎓 Formação WebMCP</h3><p>Cinco cursos, do zero ao expert: sites que conversam com agentes, integração e desenvolvimento de agentes.</p><p><a href="https://inematds.github.io/webmcp-1-formacao/" target="_blank" rel="noopener">Começar pela Formação WebMCP</a></p></div>
-    <div class="card"><h3>📡 AIV 2026 — AI Visibility</h3><p>Playbook de AEO/GEO: como ser citado pelas IAs, com o case do INEMA.</p><p><a href="https://inematds.github.io/aiv2026/guia/" target="_blank" rel="noopener">Ver o guia do AIV 2026</a></p></div>
-    <div class="card"><h3>📅 WebMCP nos eventos</h3><p>A área de WebMCP do Eventos INEMA: prepare seu site para conversar com agentes.</p><p><a href="https://eventos.inema.pro/webmcp/" target="_blank" rel="noopener">eventos.inema.pro/webmcp</a></p></div>
-    <div class="card"><h3>🛠️ claude-seo</h3><p>Skill de análise de SEO para o Claude Code: SEO técnico, conteúdo (E-E-A-T), schema, sitemaps e busca por IA (GEO). Complementa a auditoria da etapa 1.</p><p><a href="https://github.com/inematds/claude-seo" target="_blank" rel="noopener">github.com/inematds/claude-seo</a></p></div>
-    <div class="card"><h3>🧭 Aprender IA</h3><p>O guia pilar do INEMA.CLUB, em três idiomas, com trilhas e cursos abertos.</p><p><a href="https://www.inema.club/aprender-inteligencia-artificial/" target="_blank" rel="noopener">inema.club/aprender-inteligencia-artificial</a></p></div>
+    <div class="card"><h3>🧪 WebMCP Readiness</h3><p>Teste se o seu site está pronto para agentes de IA: descoberta, manifestos, ferramentas e boas práticas.</p><p><a href="https://webmcp.arckhe.pro/" target="_blank" rel="noopener">webmcp.arckhe.pro</a></p></div>
+    <div class="card"><h3>🎓 Formação WebMCP</h3><p>Cinco cursos, do zero ao expert: sites que conversam com agentes, integração e desenvolvimento de agentes.</p><p><a href="https://linnoff88-dev.github.io/arckhe-seo-metodo/webmcp-1-formacao/" target="_blank" rel="noopener">Começar pela Formação WebMCP</a></p></div>
+    <div class="card"><h3>📡 AIV 2026 — AI Visibility</h3><p>Playbook de AEO/GEO: como ser citado pelas IAs, com o case do ARCKHÉ AI.</p><p><a href="https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/" target="_blank" rel="noopener">Ver o guia do AIV 2026</a></p></div>
+    <div class="card"><h3>📅 WebMCP nos eventos</h3><p>A área de WebMCP do Eventos ARCKHÉ AI: prepare seu site para conversar com agentes.</p><p><a href="https://eventos.arckhe.pro/webmcp/" target="_blank" rel="noopener">eventos.arckhe.pro/webmcp</a></p></div>
+    <div class="card"><h3>🛠️ claude-seo</h3><p>Skill de análise de SEO para o Claude Code: SEO técnico, conteúdo (E-E-A-T), schema, sitemaps e busca por IA (GEO). Complementa a auditoria da etapa 1.</p><p><a href="https://github.com/linnoff88-dev/claude-seo" target="_blank" rel="noopener">github.com/linnoff88-dev/claude-seo</a></p></div>
+    <div class="card"><h3>🧭 Aprender IA</h3><p>O guia pilar do ARCKHÉ AI, em três idiomas, com trilhas e cursos abertos.</p><p><a href="https://linnoff88-dev.github.io/arckhe-seo-metodo/aprender-inteligencia-artificial/" target="_blank" rel="noopener">arckhe/aprender-inteligencia-artificial</a></p></div>
   </div>
 </div></section>
 
@@ -303,8 +302,8 @@ https://www.googleapis.com/auth/cloud-platform</pre></div>
   <div class="wrap">
     <div class="pill">Search Console</div><div class="pill">Bing Webmaster</div><div class="pill">IndexNow</div><div class="pill">schema.org</div><div class="pill">llms.txt</div><div class="pill">Claude Code · Codex</div>
     <p style="margin-top:18px">inemaSEO · método aberto, licença MIT ·
-      <a href="https://github.com/inematds/inemaseo-metodo">inematds/inemaseo-metodo</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-seo-metodo">linnoff88-dev/inemaseo-metodo</a> ·
+      <a href="https://arckhe">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

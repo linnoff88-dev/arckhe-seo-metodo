@@ -2,7 +2,7 @@
 
 Como colocar um site em destaque no Google, no Bing e nas buscas das IAs (ChatGPT, Perplexity, Copilot,
 AI Overviews) sem ferramenta paga, usando agentes de IA para o trabalho repetitivo e um humano para as
-decisões. É o método que aplicamos no ecossistema INEMA (portal, notícias, eventos e ~300 cursos abertos
+decisões. É o método que aplicamos no ecossistema ARCKHÉ AI (portal, notícias, eventos e ~300 cursos abertos
 no GitHub Pages) em setembro e outubro de 2026.
 
 > Princípio: **nada de conteúdo inventado.** Cada página nova ou se apoia num ativo real (curso, projeto,
