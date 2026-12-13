@@ -47,11 +47,11 @@ Nada aquí contiene claves, IDs ni datos de sitios: todo entra por variable de e
 ## Proyectos relacionados
 
 - [WebMCP Readiness](https://webmcp.arckhe.pro/): comprueba si tu sitio está listo para agentes de IA.
-- [Formación WebMCP](https://linnoff88-dev.github.io/arckhe-seo-metodo/webmcp-1-formacao/): cinco cursos, de cero a experto.
+- [Formación WebMCP](https://linnoff88-dev.github.io/arckhe-seo-metodo/): cinco cursos, de cero a experto.
 - [AIV 2026 — AI Visibility](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/): playbook de AEO/GEO.
 - [WebMCP en Eventos ARCKHÉ AI](https://eventos.arckhe.pro/webmcp/)
-- [claude-seo](https://github.com/linnoff88-dev/claude-seo): skill de análisis de SEO para Claude Code.
-- [Aprender IA en ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-metodo/aprender-inteligencia-artificial/)
+- [claude-seo](https://github.com/linnoff88-dev/arckhe-claude-seo): skill de análisis de SEO para Claude Code.
+- [Aprender IA en ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-metodo/)
 
 ---
 
