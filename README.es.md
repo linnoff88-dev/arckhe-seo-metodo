@@ -1,8 +1,8 @@
-# 🔎 inemaSEO — tu sitio en primer plano
+# 🔎 ARCKHÉ SEO — tu sitio en primer plano
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inemaSEO — tu sitio en primer plano](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/es/)
+[![ARCKHÉ SEO — tu sitio en primer plano](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/es/)
 
 El método que usamos en el ecosistema ARCKHÉ AI para que nos encuentren en **Google**, en **Bing** y en las respuestas
 de las **IAs** (ChatGPT, Perplexity, Copilot, AI Overviews), sin herramientas de pago y sin contenido inventado.

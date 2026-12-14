@@ -1,8 +1,8 @@
-# 🔎 inemaSEO — seu site em destaque
+# 🔎 ARCKHÉ SEO — seu site em destaque
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inemaSEO — seu site em destaque](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/)
+[![ARCKHÉ SEO — seu site em destaque](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/)
 
 O método que usamos no ecossistema ARCKHÉ AI para ser encontrado no **Google**, no **Bing** e nas respostas
 das **IAs** (ChatGPT, Perplexity, Copilot, AI Overviews), sem ferramenta paga e sem conteúdo inventado.

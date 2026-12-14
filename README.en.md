@@ -1,8 +1,8 @@
-# 🔎 inemaSEO — your site in the spotlight
+# 🔎 ARCKHÉ SEO — your site in the spotlight
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![inemaSEO — your site in the spotlight](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/en/)
+[![ARCKHÉ SEO — your site in the spotlight](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/en/)
 
 The method we use across the ARCKHÉ AI ecosystem to get found on **Google**, **Bing** and in answers from
 **AIs** (ChatGPT, Perplexity, Copilot, AI Overviews), with no paid tools and no invented content.

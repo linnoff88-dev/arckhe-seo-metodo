@@ -1,4 +1,4 @@
-# O método inemaSEO
+# O método ARCKHÉ SEO
 
 Como colocar um site em destaque no Google, no Bing e nas buscas das IAs (ChatGPT, Perplexity, Copilot,
 AI Overviews) sem ferramenta paga, usando agentes de IA para o trabalho repetitivo e um humano para as
